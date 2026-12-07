@@ -1,0 +1,147 @@
+{
+  "findings": [
+    {
+      "file": "billing.py",
+      "line": 2,
+      "category": "Testes",
+      "evidence": "# FIXME missing unit tests for billing edge cases",
+      "source": "IA • Naive Bayes",
+      "confidence": 0.995,
+      "action": "Registrar comportamento atual e adicionar testes de regressão.",
+      "affected": [
+        "checkout.py",
+        "main.py",
+        "reports.py"
+      ],
+      "criticality": 5,
+      "reach": 3,
+      "target_match": true,
+      "severity": 4,
+      "score": 42
+    },
+    {
+      "file": "taxes.py",
+      "line": 1,
+      "category": "Conhecimento",
+      "evidence": "# TODO only one engineer knows this rule",
+      "source": "IA • Naive Bayes",
+      "confidence": 0.94,
+      "action": "Validar regras com especialistas e registrar decisões e exemplos.",
+      "affected": [
+        "billing.py",
+        "checkout.py",
+        "main.py",
+        "reports.py"
+      ],
+      "criticality": 5,
+      "reach": 4,
+      "target_match": true,
+      "severity": 3,
+      "score": 40
+    },
+    {
+      "file": "billing.py",
+      "line": 3,
+      "category": "Implementação",
+      "evidence": "# TODO temporary workaround hardcoded value",
+      "source": "IA • Naive Bayes",
+      "confidence": 0.746,
+      "action": "Criar testes de caracterização e refatorar em pequenos passos.",
+      "affected": [
+        "checkout.py",
+        "main.py",
+        "reports.py"
+      ],
+      "criticality": 5,
+      "reach": 3,
+      "target_match": true,
+      "severity": 3,
+      "score": 38
+    },
+    {
+      "file": "billing.py",
+      "line": 5,
+      "category": "Implementação",
+      "evidence": "total: complexidade aproximada 6 (limiar 6)",
+      "source": "AST • regra",
+      "confidence": null,
+      "action": "Criar testes de caracterização e refatorar em pequenos passos.",
+      "affected": [
+        "checkout.py",
+        "main.py",
+        "reports.py"
+      ],
+      "criticality": 5,
+      "reach": 3,
+      "target_match": true,
+      "severity": 3,
+      "score": 38
+    },
+    {
+      "file": "reports.py",
+      "line": 2,
+      "category": "Documentação",
+      "evidence": "# TODO document business rule and assumptions",
+      "source": "IA • Naive Bayes",
+      "confidence": 0.841,
+      "action": "Documentar contrato, exemplos e decisões com revisão da equipe.",
+      "affected": [
+        "main.py"
+      ],
+      "criticality": 3,
+      "reach": 1,
+      "target_match": false,
+      "severity": 2,
+      "score": 19
+    },
+    {
+      "file": "theme.py",
+      "line": 1,
+      "category": "Implementação",
+      "evidence": "# TODO duplicated validation copied code",
+      "source": "IA • Naive Bayes",
+      "confidence": 0.871,
+      "action": "Criar testes de caracterização e refatorar em pequenos passos.",
+      "affected": [],
+      "criticality": 1,
+      "reach": 0,
+      "target_match": false,
+      "severity": 3,
+      "score": 15
+    },
+    {
+      "file": "main.py",
+      "line": 3,
+      "category": "Não dívida",
+      "evidence": "# TODO add new feature requested by customer",
+      "source": "IA • Naive Bayes",
+      "confidence": 0.99,
+      "action": "Revisar manualmente a intenção do comentário.",
+      "affected": [],
+      "criticality": 4,
+      "reach": 0,
+      "target_match": false,
+      "severity": 0,
+      "score": 0
+    }
+  ],
+  "graph": {
+    "billing.py": [
+      "taxes.py"
+    ],
+    "taxes.py": [],
+    "checkout.py": [
+      "billing.py"
+    ],
+    "reports.py": [
+      "billing.py"
+    ],
+    "main.py": [
+      "checkout.py",
+      "reports.py"
+    ],
+    "theme.py": []
+  },
+  "errors": [],
+  "files": 6
+}
