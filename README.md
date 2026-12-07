@@ -40,6 +40,3 @@ Corpus pequeno e artificial; vocabulário limitado; falsos positivos/negativos; 
 - Arcan: https://docs.arcan.tech/
 - DebtViz: https://github.com/yikun-li/visdom-satd-management-system
 - Python AST: https://docs.python.org/3/library/ast.html
-
-## Publicação
-Crie um repositório público novo em https://github.com/new e envie os arquivos desta pasta (não o ZIP sozinho). Inclua este README. Confira o acesso em janela anônima. Grave a demonstração local e entregue os dois links no Canvas. Não envie código confidencial. Consulte as regras da disciplina sobre uso e declaração de IA na elaboração do trabalho.
